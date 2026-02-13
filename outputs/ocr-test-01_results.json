@@ -1,0 +1,285 @@
+{
+  "input_image": "ocr-test-3.png",
+  "processing_time_seconds": 17.0,
+  "num_text_regions": 12,
+  "confidence_threshold": 0.15,
+  "extracted_text": [
+    {
+      "text": "720",
+      "confidence": 0.9998,
+      "bounding_box": [
+        [
+          279,
+          287
+        ],
+        [
+          336,
+          294
+        ],
+        [
+          331,
+          326
+        ],
+        [
+          274,
+          318
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "RDS",
+      "confidence": 0.9634,
+      "bounding_box": [
+        [
+          339,
+          295
+        ],
+        [
+          402,
+          303
+        ],
+        [
+          397,
+          334
+        ],
+        [
+          334,
+          325
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "7-62MM",
+      "confidence": 0.5786,
+      "bounding_box": [
+        [
+          232,
+          307
+        ],
+        [
+          354,
+          328
+        ],
+        [
+          346,
+          364
+        ],
+        [
+          224,
+          343
+        ]
+      ],
+      "source": "easyocr_original"
+    },
+    {
+      "text": "BALL",
+      "confidence": 0.995,
+      "bounding_box": [
+        [
+          356,
+          322
+        ],
+        [
+          458,
+          335
+        ],
+        [
+          452,
+          378
+        ],
+        [
+          350,
+          365
+        ]
+      ],
+      "source": "easyocr_sharpen_denoise"
+    },
+    {
+      "text": "RG",
+      "confidence": 0.7672,
+      "bounding_box": [
+        [
+          66,
+          350
+        ],
+        [
+          102,
+          350
+        ],
+        [
+          102,
+          380
+        ],
+        [
+          66,
+          380
+        ]
+      ],
+      "source": "easyocr_clahe_enhanced"
+    },
+    {
+      "text": "22.7.9",
+      "confidence": 0.6872,
+      "bounding_box": [
+        [
+          107,
+          355
+        ],
+        [
+          192,
+          370
+        ],
+        [
+          186,
+          395
+        ],
+        [
+          102,
+          380
+        ]
+      ],
+      "source": "easyocr_morphological"
+    },
+    {
+      "text": "L2A2",
+      "confidence": 0.6103,
+      "bounding_box": [
+        [
+          295,
+          349
+        ],
+        [
+          388,
+          365
+        ],
+        [
+          380,
+          401
+        ],
+        [
+          287,
+          385
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "IN",
+      "confidence": 0.8834,
+      "bounding_box": [
+        [
+          244,
+          382
+        ],
+        [
+          280,
+          382
+        ],
+        [
+          280,
+          412
+        ],
+        [
+          244,
+          412
+        ]
+      ],
+      "source": "easyocr_sharpen_denoise"
+    },
+    {
+      "text": "CTNS",
+      "confidence": 0.2218,
+      "bounding_box": [
+        [
+          286,
+          384
+        ],
+        [
+          356,
+          397
+        ],
+        [
+          350,
+          424
+        ],
+        [
+          280,
+          410
+        ]
+      ],
+      "source": "easyocr_morphological"
+    },
+    {
+      "text": "MK 3",
+      "confidence": 0.7474,
+      "bounding_box": [
+        [
+          359,
+          401
+        ],
+        [
+          437,
+          401
+        ],
+        [
+          437,
+          437
+        ],
+        [
+          359,
+          437
+        ]
+      ],
+      "source": "easyocr_sharpen_denoise"
+    },
+    {
+      "text": "WT",
+      "confidence": 0.5022,
+      "bounding_box": [
+        [
+          532,
+          428
+        ],
+        [
+          584,
+          428
+        ],
+        [
+          584,
+          460
+        ],
+        [
+          532,
+          460
+        ]
+      ],
+      "source": "easyocr_clahe_enhanced"
+    },
+    {
+      "text": "6KG",
+      "confidence": 0.7922,
+      "bounding_box": [
+        [
+          593,
+          428
+        ],
+        [
+          657,
+          445
+        ],
+        [
+          647,
+          478
+        ],
+        [
+          583,
+          461
+        ]
+      ],
+      "source": "easyocr_sharpen_denoise"
+    }
+  ],
+  "full_text": "720 | RDS | 7-62MM | BALL | RG | 22.7.9 | L2A2 | IN | CTNS | MK 3 | WT | 6KG"
+}

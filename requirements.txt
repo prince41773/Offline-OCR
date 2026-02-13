@@ -1,0 +1,22 @@
+# ============================================================
+# Part B: Offline OCR for Stenciled / Industrial Text
+# Environment Dependencies
+# ============================================================
+
+# Core OCR Engine (fully offline after initial model download)
+easyocr>=1.7.1
+
+# Image processing & computer vision
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Secondary OCR engine (offline, local) — optional fallback
+pytesseract>=0.3.10
+
+# Visualization & UI
+streamlit>=1.28.0
+matplotlib>=3.7.0
+
+# Utilities
+tqdm>=4.65.0

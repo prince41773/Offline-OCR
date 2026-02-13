@@ -1,0 +1,101 @@
+{
+  "input_image": "C:\\Users\\princ\\OneDrive\\Desktop\\ai-assingment\\Part B Offline OCR\\datasets\\ocr-test-2.jpg",
+  "processing_time_seconds": 29.61,
+  "num_text_regions": 4,
+  "extracted_text": [
+    {
+      "text": "33",
+      "confidence": 0.8376,
+      "bounding_box": [
+        [
+          703,
+          649
+        ],
+        [
+          791,
+          649
+        ],
+        [
+          791,
+          755
+        ],
+        [
+          703,
+          755
+        ]
+      ],
+      "detection_source": "easyocr_inverted"
+    },
+    {
+      "text": "I",
+      "confidence": 0.6373,
+      "bounding_box": [
+        [
+          465,
+          707
+        ],
+        [
+          505,
+          707
+        ],
+        [
+          505,
+          787
+        ],
+        [
+          465,
+          787
+        ]
+      ],
+      "detection_source": "easyocr_sharpen_denoise"
+    },
+    {
+      "text": "HHGBU",
+      "confidence": 0.2173,
+      "bounding_box": [
+        [
+          623,
+          765
+        ],
+        [
+          793,
+          765
+        ],
+        [
+          793,
+          897
+        ],
+        [
+          623,
+          897
+        ]
+      ],
+      "detection_source": "easyocr_clahe_enhanced"
+    },
+    {
+      "text": "#TP",
+      "confidence": 0.8909,
+      "bounding_box": [
+        [
+          463,
+          814
+        ],
+        [
+          596,
+          791
+        ],
+        [
+          610,
+          914
+        ],
+        [
+          477,
+          937
+        ]
+      ],
+      "detection_source": "easyocr_clahe_enhanced"
+    }
+  ],
+  "full_text": "33 | I | HHGBU | #TP",
+  "output_image": "C:\\Users\\princ\\OneDrive\\Desktop\\ai-assingment\\Part B Offline OCR\\outputs\\ocr-test-2_annotated.jpg"
+}

@@ -1,0 +1,147 @@
+{
+  "input_image": "demo_stencil_box.jpg",
+  "processing_time_seconds": 15.67,
+  "num_text_regions": 6,
+  "confidence_threshold": 0.15,
+  "extracted_text": [
+    {
+      "text": "64TH SPT CEN RAO",
+      "confidence": 0.9596,
+      "bounding_box": [
+        [
+          54,
+          114
+        ],
+        [
+          434,
+          114
+        ],
+        [
+          434,
+          162
+        ],
+        [
+          54,
+          162
+        ]
+      ],
+      "source": "easyocr_morphological"
+    },
+    {
+      "text": "ADC   SPT   TEAM",
+      "confidence": 0.7696,
+      "bounding_box": [
+        [
+          55,
+          189
+        ],
+        [
+          323,
+          189
+        ],
+        [
+          323,
+          231
+        ],
+        [
+          55,
+          231
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "720 RDS",
+      "confidence": 0.9998,
+      "bounding_box": [
+        [
+          57,
+          283
+        ],
+        [
+          191,
+          283
+        ],
+        [
+          191,
+          321
+        ],
+        [
+          57,
+          321
+        ]
+      ],
+      "source": "easyocr_clahe_enhanced"
+    },
+    {
+      "text": "7-62MM BALL L2A2",
+      "confidence": 0.8388,
+      "bounding_box": [
+        [
+          57,
+          341
+        ],
+        [
+          349,
+          341
+        ],
+        [
+          349,
+          381
+        ],
+        [
+          57,
+          381
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "WT",
+      "confidence": 0.8037,
+      "bounding_box": [
+        [
+          546,
+          408
+        ],
+        [
+          584,
+          408
+        ],
+        [
+          584,
+          438
+        ],
+        [
+          546,
+          438
+        ]
+      ],
+      "source": "easyocr_inverted"
+    },
+    {
+      "text": "6KG",
+      "confidence": 0.9465,
+      "bounding_box": [
+        [
+          587,
+          403
+        ],
+        [
+          638,
+          413
+        ],
+        [
+          631,
+          447
+        ],
+        [
+          580,
+          437
+        ]
+      ],
+      "source": "easyocr_inverted"
+    }
+  ],
+  "full_text": "64TH SPT CEN RAO | ADC   SPT   TEAM | 720 RDS | 7-62MM BALL L2A2 | WT | 6KG"
+}
